@@ -1,5 +1,7 @@
 # 💫 About Me:
-I'm currently working as a devops engineer at Atos global IT Solutions and services pvt Ltd.
+DevOps professional with 3.3 years of experience in CI/CD, containerization and cloud services, dedicated to optimizing software delivery 
+pipelines and enhancing collaboration across teams for efficient and secure deployments. Skilled in leveraging the latest DevOps tools and 
+practices to drive efficiency, reliability, and innovation.
 
 
 ## 🌐 Socials:
